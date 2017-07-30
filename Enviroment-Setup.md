@@ -10,7 +10,7 @@ Now, open **.bash_profile** through vim editor and paste the above configuration
 
 To save the **.bash_profile**, press **ESC key** and type **:x** and then **ENTER key**.
 
-# Java setup
+## Java setup
 
 update the below in your **.bash_profile**. Make sure you have JDK version 1.8 installed in your machine
 
