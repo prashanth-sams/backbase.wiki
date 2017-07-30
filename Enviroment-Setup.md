@@ -1,9 +1,7 @@
 ## Configure maven in MAC
 
 `export M2_HOME=/usr/local/apache-maven/apache-maven-3.3.9`
-
 `export M2=$M2_HOME/bin`
-
 `export PATH=$M2:$PATH`
 
 Now, open **.bash_profile** through vim editor and paste the above configuration 
